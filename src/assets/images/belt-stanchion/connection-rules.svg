@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="608" height="290" viewBox="0 0 608 290" role="img" aria-labelledby="title desc">
+  <title id="title">가로·세로 구간의 벨트 연결 규칙</title>
+  <desc id="desc">왼쪽 그림의 가로 벨트는 오른쪽 봉의 인출구에서 왼쪽 봉의 결합구로 이어진다. 오른쪽 그림의 세로 벨트는 위쪽 봉의 인출구에서 아래쪽 봉의 결합구로 이어진다. 네 봉 모두 인출구는 왼쪽과 아래, 결합구는 오른쪽과 위에 있다.</desc>
+  <defs>
+    <circle id="out" r="5.5" fill="#0369a1" stroke="#075985"/>
+    <rect id="in" x="-5" y="-5" width="10" height="10" rx="1.8" fill="#fff" stroke="#475569" stroke-width="1.75"/>
+    <g id="post">
+      <circle r="13" fill="#e0f2fe" stroke="#64748b" stroke-width="1.5"/>
+      <use href="#out" x="-16"/>
+      <use href="#out" y="16"/>
+      <use href="#in" x="16"/>
+      <use href="#in" y="-16"/>
+    </g>
+  </defs>
+  <rect width="608" height="290" rx="18" fill="#f8fafc"/>
+  <g font-family="system-ui, sans-serif" fill="#0f172a">
+    <g fill="#fff" stroke="#cbd5e1" stroke-width="1.5">
+      <rect x="12" y="16" width="284" height="220" rx="14"/>
+      <rect x="312" y="16" width="284" height="220" rx="14"/>
+    </g>
+    <g font-size="22" font-weight="700" text-anchor="middle">
+      <text x="154" y="53">가로 구간</text>
+      <text x="454" y="53">세로 구간</text>
+    </g>
+    <g font-size="18" text-anchor="middle" fill="#475569">
+      <text x="154" y="79">오른쪽에서 왼쪽으로</text>
+      <text x="454" y="79">위에서 아래로</text>
+    </g>
+    <g stroke="#64748b" stroke-width="2.5">
+      <path d="M96 159H212"/>
+      <path d="M454 130V186"/>
+    </g>
+    <g fill="#334155">
+      <path d="M159 153l-10 6 10 6z"/>
+      <path d="M448 153l6 10 6-10z"/>
+    </g>
+    <use href="#post" x="80" y="159"/>
+    <use href="#post" x="228" y="159"/>
+    <use href="#post" x="454" y="114"/>
+    <use href="#post" x="454" y="202"/>
+    <g font-size="18">
+      <use href="#out" x="111" y="262"/>
+      <text x="125" y="269">인출구</text>
+      <use href="#in" x="236" y="262"/>
+      <text x="251" y="269">결합구</text>
+      <path d="M355 262h25" stroke="#64748b" stroke-width="2.5"/>
+      <path d="M376 257l8 5-8 5z" fill="#334155"/>
+      <text x="393" y="269">벨트를 뽑는 방향</text>
+    </g>
+  </g>
+</svg>
