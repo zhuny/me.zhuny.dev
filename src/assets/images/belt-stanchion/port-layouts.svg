@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="326" viewBox="0 0 640 326" role="img" aria-labelledby="title desc">
+  <title id="title">인출구 두 개의 배치</title>
+  <desc id="desc">봉을 위에서 본 그림. 왼쪽 봉은 왼쪽과 아래쪽에 인출구가 있고, 오른쪽 봉은 왼쪽과 오른쪽에 인출구가 있다. 나머지 방향은 결합구다.</desc>
+  <rect width="640" height="326" rx="20" fill="#f8fafc"/>
+  <g fill="#fff" stroke="#cbd5e1" stroke-width="2">
+    <rect x="24" y="24" width="284" height="232" rx="16"/>
+    <rect x="332" y="24" width="284" height="232" rx="16"/>
+  </g>
+  <g font-family="system-ui, sans-serif" fill="#0f172a" font-size="24" font-weight="650" text-anchor="middle">
+    <text x="166" y="65">이웃한 배치</text>
+    <text x="474" y="65">마주 보는 배치</text>
+  </g>
+  <defs>
+    <g id="post">
+      <path d="M-65 0H65 M0-65V65" stroke="#94a3b8" stroke-width="3"/>
+      <circle r="38" fill="#e2e8f0" stroke="#64748b" stroke-width="2"/>
+    </g>
+    <circle id="out" r="12" fill="#0369a1" stroke="#075985" stroke-width="2"/>
+    <rect id="in" x="-11" y="-11" width="22" height="22" rx="3" fill="#fff" stroke="#475569" stroke-width="3"/>
+  </defs>
+  <g transform="translate(166 158)">
+    <use href="#post"/>
+    <use href="#out" x="-65"/>
+    <use href="#out" y="65"/>
+    <use href="#in" x="65"/>
+    <use href="#in" y="-65"/>
+  </g>
+  <g transform="translate(474 158)">
+    <use href="#post"/>
+    <use href="#out" x="-65"/>
+    <use href="#out" x="65"/>
+    <use href="#in" y="-65"/>
+    <use href="#in" y="65"/>
+  </g>
+  <g font-family="system-ui, sans-serif" font-size="22" fill="#0f172a">
+    <use href="#out" x="203" y="290"/>
+    <text x="225" y="298">인출구</text>
+    <use href="#in" x="361" y="290"/>
+    <text x="383" y="298">결합구</text>
+  </g>
+</svg>
